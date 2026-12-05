@@ -6,9 +6,9 @@
       "language": "TypeScript",
       "languageColor": "bg-blue-400",
       "url": "https://github.com/slatejack/rc-bullets-ts",
-      "stars": 31,
+      "stars": 32,
       "forks": 6,
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-05"
     },
     {
       "name": "jev-desktop",
@@ -61,5 +61,5 @@
       "updatedAt": "2024-04-01"
     }
   ],
-  "lastUpdated": "2026-12-04T03:57:46.203Z"
+  "lastUpdated": "2026-12-05T11:34:12.278Z"
 }
