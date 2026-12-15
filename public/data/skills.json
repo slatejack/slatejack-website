@@ -2,13 +2,13 @@
   "languages": [
     {
       "name": "TypeScript",
-      "level": 81,
+      "level": 82,
       "icon": "fab fa-js-square",
       "color": "text-blue-400"
     },
     {
       "name": "JavaScript",
-      "level": 12,
+      "level": 11,
       "icon": "fab fa-js-square",
       "color": "text-yellow-400"
     },
@@ -19,16 +19,16 @@
       "color": "text-gray-400"
     },
     {
-      "name": "Less",
-      "level": 2,
-      "icon": "fas fa-code",
-      "color": "text-gray-400"
-    },
-    {
       "name": "Rust",
       "level": 1,
       "icon": "fas fa-cog",
       "color": "text-orange-600"
+    },
+    {
+      "name": "Less",
+      "level": 1,
+      "icon": "fas fa-code",
+      "color": "text-gray-400"
     }
   ],
   "frameworks": [
@@ -65,5 +65,5 @@
       "color": "text-orange-500"
     }
   ],
-  "lastUpdated": "2026-12-14T18:40:13.085Z"
+  "lastUpdated": "2026-12-15T22:44:37.317Z"
 }
